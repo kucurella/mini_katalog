@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "brand": "Apple",
+    "category": "Telefon",
+    "price": 54999.99,
+    "rating": 4.8,
+    "stock": 12,
+    "description": "A17 Pro çip, titanyum tasarım, 48MP kamera sistemi ve USB-C ile gelen en güçlü iPhone. ProMotion ekran teknolojisi ve gelişmiş fotoğrafçılık özellikleriyle öne çıkar.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=iPhone+15+Pro",
+    "specs": {
+      "İşlemci": "Apple A17 Pro",
+      "Ekran": "6.1 inç Super Retina XDR",
+      "RAM": "8 GB",
+      "Depolama": "256 GB",
+      "Batarya": "3274 mAh"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24 Ultra",
+    "brand": "Samsung",
+    "category": "Telefon",
+    "price": 49999.99,
+    "rating": 4.7,
+    "stock": 8,
+    "description": "Snapdragon 8 Gen 3, entegre S Pen, 200MP kamera ve yapay zeka destekli özelliklerle donatılmış amiral gemisi Android telefon.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=Galaxy+S24",
+    "specs": {
+      "İşlemci": "Snapdragon 8 Gen 3",
+      "Ekran": "6.8 inç Dynamic AMOLED 2X",
+      "RAM": "12 GB",
+      "Depolama": "256 GB",
+      "Batarya": "5000 mAh"
+    }
+  },
+  {
+    "id": 3,
+    "name": "MacBook Pro 14\"",
+    "brand": "Apple",
+    "category": "Laptop",
+    "price": 74999.99,
+    "rating": 4.9,
+    "stock": 5,
+    "description": "M3 Pro çip ile inanılmaz performans ve verimlilik sunan profesyonel laptop. Liquid Retina XDR ekran, uzun pil ömrü ve kompakt tasarımıyla dikkat çeker.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=MacBook+Pro",
+    "specs": {
+      "İşlemci": "Apple M3 Pro",
+      "Ekran": "14.2 inç Liquid Retina XDR",
+      "RAM": "18 GB",
+      "Depolama": "512 GB SSD",
+      "Batarya": "70 Wh"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Dell XPS 15",
+    "brand": "Dell",
+    "category": "Laptop",
+    "price": 52999.99,
+    "rating": 4.6,
+    "stock": 7,
+    "description": "Intel Core i7 işlemci ve NVIDIA GeForce RTX 4060 ile güçlü bir performans sunan premium laptop. OLED ekranı ve ince tasarımıyla profesyoneller için ideal.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=Dell+XPS+15",
+    "specs": {
+      "İşlemci": "Intel Core i7-13700H",
+      "Ekran": "15.6 inç OLED 3.5K",
+      "RAM": "16 GB DDR5",
+      "Depolama": "512 GB NVMe SSD",
+      "Batarya": "86 Wh"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Aksesuar",
+    "price": 8999.99,
+    "rating": 4.8,
+    "stock": 20,
+    "description": "Sektörün en iyi aktif gürültü engelleme özelliğine sahip kablosuz kulaklık. 30 saate varan pil ömrü ve kristal netliğinde ses kalitesiyle öne çıkar.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=Sony+WH-1000XM5",
+    "specs": {
+      "Sürücü": "30mm Dinamik",
+      "ANC": "Evet (Çift Çip)",
+      "Bağlantı": "Bluetooth 5.2",
+      "Pil": "30 saat",
+      "Ağırlık": "250 g"
+    }
+  },
+  {
+    "id": 6,
+    "name": "iPad Pro 12.9\"",
+    "brand": "Apple",
+    "category": "Tablet",
+    "price": 44999.99,
+    "rating": 4.7,
+    "stock": 9,
+    "description": "M2 çip ile masaüstü sınıfı performans sunan profesyonel tablet. Liquid Retina XDR ekran, Apple Pencil ve Magic Keyboard desteğiyle üretkenliği zirveye taşır.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=iPad+Pro",
+    "specs": {
+      "İşlemci": "Apple M2",
+      "Ekran": "12.9 inç Liquid Retina XDR",
+      "RAM": "8 GB",
+      "Depolama": "256 GB",
+      "Bağlantı": "Wi-Fi 6E + Bluetooth 5.3"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Logitech MX Master 3S",
+    "brand": "Logitech",
+    "category": "Aksesuar",
+    "price": 2499.99,
+    "rating": 4.9,
+    "stock": 35,
+    "description": "8000 DPI hassasiyetiyle profesyonel kullanım için tasarlanmış kablosuz mouse. Sessiz tıklama mekanizması, ergonomik tasarım ve 70 günlük pil ömrüyle verimliliği artırır.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=MX+Master+3S",
+    "specs": {
+      "DPI": "200–8000",
+      "Bağlantı": "Bluetooth / USB-A",
+      "Pil": "70 gün",
+      "Ağırlık": "141 g",
+      "Uyumluluk": "Win / Mac / Linux"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Samsung 27\" 4K Monitor",
+    "brand": "Samsung",
+    "category": "Monitör",
+    "price": 14999.99,
+    "rating": 4.5,
+    "stock": 14,
+    "description": "IPS panel, 4K çözünürlük ve HDR600 desteğiyle renk doğruluğu gerektiren profesyonel işler için ideal monitör. USB-C ile tek kablo bağlantısı sunar.",
+    "imageUrl": "https://via.placeholder.com/300x300/1E40AF/FFFFFF?text=Samsung+4K",
+    "specs": {
+      "Çözünürlük": "3840x2160 (4K)",
+      "Panel": "IPS",
+      "Yenileme": "60 Hz",
+      "HDR": "HDR600",
+      "Girişler": "USB-C, HDMI, DP"
+    }
+  }
+]
